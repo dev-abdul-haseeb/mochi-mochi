@@ -1,6 +1,6 @@
 export const SITE_NAME = "Mochi Mochi";
 // Placeholder domain — replace with the real one before deploying (used for canonicals, sitemap, OG).
-export const SITE_URL = "https://www.mochimochi.example";
+export const SITE_URL = "https://mochi-mochi-eight.vercel.app/";
 export const SITE_DESCRIPTION =
   "Hand-made Japanese mochi, daifuku, dango and wagashi, pounded fresh every morning. Build your own gift box, order for pickup or delivery, or visit our two dessert shops.";
 export const CONTACT_EMAIL = "hello@mochimochi.example";
